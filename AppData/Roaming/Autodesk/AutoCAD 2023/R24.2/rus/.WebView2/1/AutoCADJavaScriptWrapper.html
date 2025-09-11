@@ -1,0 +1,15 @@
+<html>
+<title>Javascript API Holder</title>
+<body id="body">
+<script>
+function addScript(value)
+{
+var s = document.createElement("script");
+s.type = "text/javascript";
+s.src = value;
+s.async = false;
+document.getElementById("body").appendChild(s);
+}
+</script>
+</body>
+</html>
